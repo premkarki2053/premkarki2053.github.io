@@ -1,0 +1,25 @@
+# Java build artifacts
+java-backend/target/
+java-backend/*.class
+java-backend/.classpath
+java-backend/.project
+java-backend/.settings/
+java-backend/bin/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
