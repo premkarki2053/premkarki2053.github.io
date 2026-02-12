@@ -270,8 +270,8 @@ function render() {
                             id="userInput"
                             type="text"
                             value="${state.userInput}"
-                            placeholder="${state.isStarted ? 'Type here...' : 'Click here or start typing...'}"
-                            ${!state.isStarted && state.userInput.length === 0 ? 'disabled' : ''}
+                            placeholder="${state.isStarted ? 'Type here...' : 'Click Start Practice to begin...'}"
+                            ${!state.isStarted && state.userInput.length === 0 ? 'disabled aria-label="Type the displayed text. Click Start Practice button to begin."' : 'aria-label="Type the displayed Nepali text here"'}
                         />
                     </div>
 

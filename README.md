@@ -1,10 +1,10 @@
 # Nepali Keyboard Typing Practice
 
-A comprehensive typing practice application for learning Nepali keyboard, built with React and Java.
+A comprehensive typing practice application for learning Nepali keyboard, built with vanilla JavaScript and Java.
 
 ## 🌟 Features
 
-### Frontend (React)
+### Frontend (Vanilla JavaScript)
 - **Interactive Typing Practice**: Real-time typing practice with visual feedback
 - **Virtual Nepali Keyboard**: On-screen keyboard showing Nepali characters
 - **Live Statistics**: Real-time WPM (Words Per Minute), accuracy, and time tracking
@@ -56,7 +56,7 @@ java -jar target/nepali-typing-practice-1.0.0.jar
 ```
 .
 ├── index.html              # Main HTML file
-├── app.js                  # React application logic
+├── app.js                  # Vanilla JavaScript application
 ├── styles.css              # Styling
 ├── java-backend/           # Java backend components
 │   ├── pom.xml            # Maven configuration
@@ -80,10 +80,9 @@ java -jar target/nepali-typing-practice-1.0.0.jar
 ## 🛠️ Technologies Used
 
 - **Frontend**: 
-  - React 18
+  - Vanilla JavaScript (ES6+)
   - HTML5, CSS3
-  - Babel (for JSX transformation)
-  - Vanilla JavaScript
+  - Google Fonts (Noto Sans Devanagari)
 
 - **Backend**:
   - Java 11
